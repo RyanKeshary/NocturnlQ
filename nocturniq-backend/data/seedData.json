@@ -1,0 +1,351 @@
+[
+  {
+    "category": "🍕 Fast Food & Heavy Meals",
+    "items": [
+      { "id": 1, "name": "Burger", "nova": 4, "risk_score": 84, "alternative": "Grilled Chicken Sandwich", "healthy_hack": "Skip the mayo, ask for a lettuce wrap instead of a bun, and avoid the extra cheese." },
+      { "id": 2, "name": "Cheeseburger", "nova": 4, "risk_score": 88, "alternative": "Veggie Wrap", "healthy_hack": "Request half-cheese and load it with extra onions, tomatoes, and pickles for crunch." },
+      { "id": 3, "name": "Double patty burger", "nova": 4, "risk_score": 92, "alternative": "Grilled Chicken Salad", "healthy_hack": "Remove one patty and the top bun to cut down calories and refined carbs significantly." },
+      { "id": 4, "name": "Veg burger", "nova": 3, "risk_score": 65, "alternative": "Paneer Tikka", "healthy_hack": "Choose a grilled patty over a fried one and skip the creamy dressings." },
+      { "id": 5, "name": "Chicken burger", "nova": 4, "risk_score": 82, "alternative": "Roasted Chicken", "healthy_hack": "Opt for grilled chicken instead of crispy/fried chicken to reduce saturated fat." },
+      { "id": 6, "name": "Cheese burst pizza", "nova": 4, "risk_score": 95, "alternative": "Thin Crust Veggie", "healthy_hack": "Eat only two slices and pair it with a large green salad to slow down sugar absorption." },
+      { "id": 7, "name": "Margherita pizza (extra cheese)", "nova": 3, "risk_score": 78, "alternative": "Regular Margherita", "healthy_hack": "Blot the excess oil from the top with a napkin and add chili flakes for a metabolism boost." },
+      { "id": 8, "name": "Pepperoni pizza", "nova": 4, "risk_score": 95, "alternative": "Paneer Tikka", "healthy_hack": "Remove half the pepperoni to reduce sodium and processed meat exposure." },
+      { "id": 9, "name": "Loaded nachos", "nova": 4, "risk_score": 85, "alternative": "Baked Corn Chips", "healthy_hack": "Ask for the cheese sauce on the side and use only half. Load up on fresh salsa instead." },
+      { "id": 10, "name": "French fries", "nova": 4, "risk_score": 84, "alternative": "Roasted Sweet Potato", "healthy_hack": "Ask for 'no salt' to control sodium and share the portion with a friend." },
+      { "id": 11, "name": "Peri peri fries", "nova": 4, "risk_score": 86, "alternative": "Spiced Makhana", "healthy_hack": "Avoid the dipping sauce; the peri-peri spice already provides enough flavor." },
+      { "id": 12, "name": "Loaded fries", "nova": 4, "risk_score": 90, "alternative": "Baked Potato Wedges", "healthy_hack": "Replace the heavy cream toppings with a yogurt-based dip if possible." },
+      { "id": 13, "name": "Fried chicken", "nova": 3, "risk_score": 88, "alternative": "Tandoori Chicken", "healthy_hack": "Remove the fried skin/breading before eating to save over 150 calories." },
+      { "id": 14, "name": "Chicken wings", "nova": 3, "risk_score": 85, "alternative": "Grilled Wings", "healthy_hack": "Choose dry rub spices instead of honey or buffalo sauces which are high in sugar." },
+      { "id": 15, "name": "Chicken nuggets", "nova": 4, "risk_score": 84, "alternative": "Steamed Momos", "healthy_hack": "Pair with a high-fiber dip like hummus instead of sweet chili sauce or ketchup." },
+      { "id": 16, "name": "Chicken popcorn", "nova": 4, "risk_score": 82, "alternative": "Roasted Chana", "healthy_hack": "Control the portion - stick to the small size and avoid the 'large' tub." },
+      { "id": 17, "name": "Shawarma (with mayo)", "nova": 3, "risk_score": 75, "alternative": "Chicken Wrap (no mayo)", "healthy_hack": "Ask for extra cabbage and cucumber inside and skip the garlic mayo/tahini." },
+      { "id": 18, "name": "Kathi roll", "nova": 3, "risk_score": 70, "alternative": "Wheat Paneer Roll", "healthy_hack": "Ask them to use less oil on the paratha and skip the extra butter/cheese." },
+      { "id": 19, "name": "Frankie", "nova": 3, "risk_score": 68, "alternative": "Oats Chilla", "healthy_hack": "Request a whole wheat base and load it with raw onions and squeeze extra lemon." },
+      { "id": 20, "name": "Hot dog", "nova": 4, "risk_score": 88, "alternative": "Corn on the cob", "healthy_hack": "Skip the bun and the mustard/ketchup; eat the sausage with grilled veggies." }
+    ]
+  },
+  {
+    "category": "🍜 Street Food & Indian Junk",
+    "items": [
+      { "id": 21, "name": "Pani puri", "nova": 2, "risk_score": 35, "alternative": "Already Moderate", "healthy_hack": "Use more 'teekha' pani and less 'meetha' chutney to keep sugar levels low." },
+      { "id": 22, "name": "Sev puri", "nova": 3, "risk_score": 55, "alternative": "Bhel Puri (no sev)", "healthy_hack": "Ask for 'zero sev' or very little sev and add extra chopped tomatoes and raw mango." },
+      { "id": 23, "name": "Bhel puri", "nova": 2, "risk_score": 40, "alternative": "Already Moderate", "healthy_hack": "Avoid the papdi and sev; focus on the puffed rice and fresh veggies." },
+      { "id": 24, "name": "Dahi puri", "nova": 3, "risk_score": 58, "alternative": "Sprouted Moong Chaat", "healthy_hack": "Request plain yogurt without added sugar and skip the sweet tamarind chutney." },
+      { "id": 25, "name": "Vada pav", "nova": 3, "risk_score": 72, "alternative": "Roasted Corn", "healthy_hack": "Don't eat the dry garlic chutney (high salt) and eat only half of the bread (pav)." },
+      { "id": 26, "name": "Pav bhaji (buttery)", "nova": 3, "risk_score": 80, "alternative": "Veggie Stir-fry", "healthy_hack": "Ask for 'dry pav' (no butter) and request the bhaji with minimal butter on top." },
+      { "id": 27, "name": "Chole bhature", "nova": 3, "risk_score": 88, "alternative": "Chole Kulcha", "healthy_hack": "Eat only one bhatura and fill up on the raw onion and green chili salad provided." },
+      { "id": 28, "name": "Samosa", "nova": 3, "risk_score": 75, "alternative": "Baked Samosa", "healthy_hack": "Peel off the thick fried corners of the crust to reduce calorie intake." },
+      { "id": 29, "name": "Samosa chaat", "nova": 3, "risk_score": 82, "alternative": "Aloo Tikki (less oil)", "healthy_hack": "Ask for more curd and less 'meetha' chutney. Skip the extra sev on top." },
+      { "id": 30, "name": "Aloo tikki", "nova": 3, "risk_score": 70, "alternative": "Roasted Sweet Potato", "healthy_hack": "Request the tikki to be roasted longer on the tawa with less oil rather than deep-fried." },
+      { "id": 31, "name": "Aloo chaat", "nova": 2, "risk_score": 50, "alternative": "Boiled Chana Chaat", "healthy_hack": "Ensure the potatoes are boiled/sauteed, not deep-fried. Add extra lemon juice." },
+      { "id": 32, "name": "Bread pakora", "nova": 3, "risk_score": 78, "alternative": "Besan Chilla", "healthy_hack": "Remove the outer fried bread layer and just eat the inner spiced potato filling." },
+      { "id": 33, "name": "Pakode (mixed fritters)", "nova": 3, "risk_score": 85, "alternative": "Steamed Dhokla", "healthy_hack": "Dab the pakodas with a tissue to soak up oil and avoid the sweet red chutney." },
+      { "id": 34, "name": "Mirchi bhaji", "nova": 3, "risk_score": 75, "alternative": "Roasted Papad", "healthy_hack": "Eat the chili but discard most of the thick gram flour batter coating." },
+      { "id": 35, "name": "Egg roll", "nova": 3, "risk_score": 65, "alternative": "Boiled Egg Salad", "healthy_hack": "Ask for a single egg and no extra oil on the paratha. Skip the commercial ketchup." },
+      { "id": 36, "name": "Mughlai paratha", "nova": 3, "risk_score": 88, "alternative": "Plain Roti + Egg Bhurji", "healthy_hack": "Share this heavy meal; it’s usually enough for two people. Avoid the extra gravy." },
+      { "id": 37, "name": "Butter naan + curry", "nova": 3, "risk_score": 78, "alternative": "Tandoori Roti + Dal", "healthy_hack": "Ask for 'Unbuttered Naan' and don't finish the rich, oily gravy of the curry." },
+      { "id": 38, "name": "Paneer butter masala", "nova": 3, "risk_score": 84, "alternative": "Paneer Tikka", "healthy_hack": "Eat the paneer pieces but avoid consuming the entire creamy, buttery base." },
+      { "id": 39, "name": "Butter chicken", "nova": 3, "risk_score": 78, "alternative": "Tandoori Chicken", "healthy_hack": "Stick to the chicken pieces and limit the gravy intake. Avoid pairing with butter naan." },
+      { "id": 40, "name": "Keema pav", "nova": 3, "risk_score": 82, "alternative": "Grilled Chicken", "healthy_hack": "Request 'dry pav' and add lots of squeeze lemon to help with digestion." }
+    ]
+  },
+  {
+    "category": "🍰 Desserts & Sugar Cravings",
+    "items": [
+      { "id": 41, "name": "Chocolate cake", "nova": 4, "risk_score": 90, "alternative": "Dark Chocolate", "healthy_hack": "Eat only the cake part and leave the heavy frosting/icing behind." },
+      { "id": 42, "name": "Pastries", "nova": 4, "risk_score": 88, "alternative": "Fruit Salad", "healthy_hack": "Choose fruit-based pastries over cream-heavy ones and share the slice." },
+      { "id": 43, "name": "Brownie", "nova": 4, "risk_score": 85, "alternative": "Oatmeal Cookies", "healthy_hack": "Warm it up and eat it slowly; the richness will make you feel full faster." },
+      { "id": 44, "name": "Brownie with ice cream", "nova": 4, "risk_score": 95, "alternative": "Yogurt with Berries", "healthy_hack": "Skip the chocolate drizzle on top and choose a single small scoop of vanilla." },
+      { "id": 45, "name": "Ice cream (any flavor)", "nova": 4, "risk_score": 82, "alternative": "Fruit Sorbet", "healthy_hack": "Choose a cup instead of a cone to save about 100 calories and unnecessary sugar." },
+      { "id": 46, "name": "Sundae", "nova": 4, "risk_score": 98, "alternative": "Frozen Grapes", "healthy_hack": "Remove the whipped cream and the cherry on top. Avoid extra syrup." },
+      { "id": 47, "name": "Donuts", "nova": 4, "risk_score": 92, "alternative": "Whole Wheat Bread", "healthy_hack": "Choose a plain glazed one instead of cream-filled or double-chocolate versions." },
+      { "id": 48, "name": "Waffles", "nova": 4, "risk_score": 88, "alternative": "Fruit Skewers", "healthy_hack": "Use fresh fruit as a topping instead of chocolate sauce or maple syrup." },
+      { "id": 49, "name": "Pancakes (with syrup)", "nova": 4, "risk_score": 85, "alternative": "Oats Pancake", "healthy_hack": "Drizzle only a tiny bit of syrup and add sliced bananas or strawberries for sweetness." },
+      { "id": 50, "name": "Gulab jamun", "nova": 3, "risk_score": 88, "alternative": "Dates", "healthy_hack": "Squeeze out the excess sugar syrup before eating. Limit yourself to one piece." },
+      { "id": 51, "name": "Rasgulla", "nova": 3, "risk_score": 75, "alternative": "Already Moderate", "healthy_hack": "Squeeze the syrup out completely. Since it's chenna-based, it's a better protein choice." },
+      { "id": 52, "name": "Jalebi", "nova": 3, "risk_score": 90, "alternative": "Roasted Nuts", "healthy_hack": "Eat it fresh and hot, but limit to two small pieces. Avoid the rabri pairing." },
+      { "id": 53, "name": "Rabri", "nova": 3, "risk_score": 85, "alternative": "Makhana Kheer", "healthy_hack": "Have a very small portion (2 spoons) and mix it with fresh apple slices." },
+      { "id": 54, "name": "Kheer", "nova": 2, "risk_score": 60, "alternative": "Already Moderate", "healthy_hack": "Don't add extra sugar; rely on the natural sweetness of milk and dry fruits." },
+      { "id": 55, "name": "Milkshake (chocolate)", "nova": 4, "risk_score": 84, "alternative": "Cold Coffee (low sugar)", "healthy_hack": "Ask for 'no ice cream' in the shake and reduce the chocolate syrup by half." },
+      { "id": 56, "name": "Thick shakes", "nova": 4, "risk_score": 95, "alternative": "Buttermilk", "healthy_hack": "Order the smallest size and don't add toppings like sprinkles or chocolate chips." },
+      { "id": 57, "name": "Bubble tea (sugary)", "nova": 4, "risk_score": 88, "alternative": "Iced Green Tea", "healthy_hack": "Ask for 0% or 25% sugar level and skip the tapioca pearls (which are pure starch)." },
+      { "id": 58, "name": "Cheesecake", "nova": 4, "risk_score": 92, "alternative": "Hung Curd Dip", "healthy_hack": "Skip the fruit jam/compote topping which is mostly sugar and preservatives." },
+      { "id": 59, "name": "Muffins", "nova": 4, "risk_score": 80, "alternative": "Banana Bread", "healthy_hack": "Eat only the top or the bottom half and share the rest. Avoid 'mega' sized muffins." },
+      { "id": 60, "name": "Cupcakes", "nova": 4, "risk_score": 85, "alternative": "Apple Slices", "healthy_hack": "Peel off the frosting entirely; the cake itself has plenty of sugar." }
+    ]
+  },
+  {
+    "category": "🍜 Instant & Comfort Foods",
+    "items": [
+      { "id": 61, "name": "Maggi noodles", "nova": 4, "risk_score": 75, "alternative": "Oats Upma", "healthy_hack": "Add lots of chopped veggies and only use half the taste-maker packet to reduce sodium." },
+      { "id": 62, "name": "Instant ramen", "nova": 4, "risk_score": 82, "alternative": "Whole Wheat Noodles", "healthy_hack": "Drain the water after boiling noodles to remove excess wax/starch, then add fresh broth." },
+      { "id": 63, "name": "Cup noodles", "nova": 4, "risk_score": 85, "alternative": "Home-made Soup", "healthy_hack": "Never drink the leftover soup; it’s where all the salt and preservatives settle." },
+      { "id": 64, "name": "Cheese pasta", "nova": 3, "risk_score": 78, "alternative": "Pesto Pasta", "healthy_hack": "Use whole wheat pasta and replace half the cheese with nutritional yeast or garlic." },
+      { "id": 65, "name": "White sauce pasta", "nova": 4, "risk_score": 88, "alternative": "Red Sauce Pasta", "healthy_hack": "Make sauce with cauliflower puree instead of heavy cream and maida." },
+      { "id": 66, "name": "Red sauce pasta", "nova": 3, "risk_score": 65, "alternative": "Already Moderate", "healthy_hack": "Add grilled chicken or tofu for protein and avoid adding extra sugar to the sauce." },
+      { "id": 67, "name": "Mac and cheese", "nova": 4, "risk_score": 90, "alternative": "Khichdi", "healthy_hack": "Add steamed broccoli or peas into the mix to add fiber and volume without more cheese." },
+      { "id": 68, "name": "Fried rice", "nova": 3, "risk_score": 72, "alternative": "Steamed Rice + Dal", "healthy_hack": "Ask for 'less oil' and 'no MSG'. Use brown rice if the restaurant offers it." },
+      { "id": 69, "name": "Schezwan rice", "nova": 4, "risk_score": 85, "alternative": "Veg Pulao", "healthy_hack": "Mix it with plain steamed rice to dilute the high-sodium Schezwan sauce." },
+      { "id": 70, "name": "Hakka noodles", "nova": 3, "risk_score": 70, "alternative": "Vermicelli Upma", "healthy_hack": "Request extra bean sprouts and bok choy to make it a more nutrient-dense meal." },
+      { "id": 71, "name": "Chowmein", "nova": 4, "risk_score": 78, "alternative": "Stir-fry Veggies", "healthy_hack": "Dab the noodles with a napkin to remove surface oil and skip the extra soy sauce." },
+      { "id": 72, "name": "Manchurian (fried)", "nova": 4, "risk_score": 88, "alternative": "Paneer Tikka", "healthy_hack": "Opt for 'Gravy Manchurian' and eat only the veggies, leaving the thick salty starch sauce." },
+      { "id": 73, "name": "Spring rolls", "nova": 4, "risk_score": 84, "alternative": "Vietnamese Summer Rolls", "healthy_hack": "Peel off the deep-fried outer shell and just eat the veggie filling." },
+      { "id": 74, "name": "Momos (fried)", "nova": 4, "risk_score": 86, "alternative": "Steamed Momos", "healthy_hack": "Switch to steamed momos immediately; fried ones absorb 3x more oil." },
+      { "id": 75, "name": "Momos (with mayo)", "nova": 4, "risk_score": 80, "alternative": "Momos with Spicy Chutney", "healthy_hack": "Ditch the mayo and use the spicy red chutney sparingly to avoid excess fat." }
+    ]
+  },
+  {
+    "category": "🥤 Drinks & High-Calorie Beverages",
+    "items": [
+      { "id": 76, "name": "Soft drinks (cola)", "nova": 4, "risk_score": 95, "alternative": "Sparkling Water", "healthy_hack": "Dilute it with 50% club soda to reduce the sugar hit per sip." },
+      { "id": 77, "name": "Diet soda", "nova": 4, "risk_score": 60, "alternative": "Lemon Water", "healthy_hack": "Don't drink it on an empty stomach; it can trigger insulin confusion." },
+      { "id": 78, "name": "Energy drinks", "nova": 4, "risk_score": 98, "alternative": "Black Coffee", "healthy_hack": "Drink half the can and save the rest; the caffeine + sugar combo is brutal at 1 AM." },
+      { "id": 79, "name": "Packaged fruit juice", "nova": 4, "risk_score": 85, "alternative": "Whole Fruit", "healthy_hack": "Mix it with water (50/50 ratio) to cut down the fructose load." },
+      { "id": 80, "name": "Cold coffee (sweetened)", "nova": 4, "risk_score": 88, "alternative": "Iced Americano", "healthy_hack": "Ask for double-shot espresso and half the sugar/milk usually added." },
+      { "id": 81, "name": "Iced latte (sugary)", "nova": 4, "risk_score": 82, "alternative": "Iced Tea (Unsweetened)", "healthy_hack": "Switch to almond or soy milk and skip the flavored syrups (vanilla/caramel)." },
+      { "id": 82, "name": "Flavored milk", "nova": 4, "risk_score": 75, "alternative": "Plain Milk", "healthy_hack": "Check the label and choose the one with the least 'Added Sugars' listed." },
+      { "id": 83, "name": "Chocolate milk", "nova": 4, "risk_score": 78, "alternative": "Buttermilk (Chaas)", "healthy_hack": "Make it at home using unsweetened cocoa powder and a tiny bit of honey." },
+      { "id": 84, "name": "Sweet lassi", "nova": 3, "risk_score": 70, "alternative": "Salted Lassi", "healthy_hack": "Switch to 'Salted Lassi' or 'Chaas' to avoid the massive sugar spike." },
+      { "id": 85, "name": "Packaged smoothies", "nova": 4, "risk_score": 80, "alternative": "Fresh Curd with Berries", "healthy_hack": "Read the ingredients; if 'Sugar' is in the top 3, avoid it. Add some chia seeds." }
+    ]
+  },
+  {
+    "category": "🍫 Packaged & Ultra-Processed Snacks",
+    "items": [
+      { "id": 87, "name": "Potato chips", "nova": 4, "risk_score": 88, "alternative": "Baked Beetroot Chips", "healthy_hack": "Put a small portion in a bowl; never eat directly from the large bag." },
+      { "id": 88, "name": "Nacho chips", "nova": 4, "risk_score": 85, "alternative": "Roasted Makhana", "healthy_hack": "Pair with home-made hung curd dip instead of commercial cheese dip." },
+      { "id": 89, "name": "Cheese balls", "nova": 4, "risk_score": 92, "alternative": "Popcorn (No butter)", "healthy_hack": "Wash your hands after every few bites to slow down the mindless snacking pace." },
+      { "id": 90, "name": "Kurkure / namkeen", "nova": 4, "risk_score": 90, "alternative": "Roasted Peanuts", "healthy_hack": "Mix it with puffed rice (murmura) to reduce the density of fried namkeen." },
+      { "id": 91, "name": "Biscuits (cream)", "nova": 4, "risk_score": 85, "alternative": "Marie Biscuits", "healthy_hack": "Separate the biscuits and scrape off half the cream before eating." },
+      { "id": 92, "name": "Chocolate bars", "nova": 4, "risk_score": 95, "alternative": "70% Dark Chocolate", "healthy_hack": "Keep the chocolate in the fridge; cold chocolate takes longer to melt and eat." },
+      { "id": 93, "name": "Candy", "nova": 4, "risk_score": 98, "alternative": "Dried Apricots", "healthy_hack": "Choose sugar-free gum instead if you just need something to chew on." },
+      { "id": 94, "name": "Toffees", "nova": 4, "risk_score": 96, "alternative": "Jaggery (small piece)", "healthy_hack": "Brush your teeth immediately after eating to prevent sugar from sitting on your enamel." },
+      { "id": 95, "name": "Packaged cakes", "nova": 4, "risk_score": 88, "alternative": "Home-made Whole Wheat Cake", "healthy_hack": "Check the expiry; the longer the shelf life, the more preservatives it has. Eat only 1/4th." },
+      { "id": 96, "name": "Instant popcorn (butter)", "nova": 4, "risk_score": 75, "alternative": "Air-popped Popcorn", "healthy_hack": "Don't add the extra 'butter seasoning' packet provided in the box." },
+      { "id": 97, "name": "Peanut butter (sweetened)", "nova": 4, "risk_score": 65, "alternative": "Unsweetened Peanut Butter", "healthy_hack": "Pair it with apple slices instead of white bread to add fiber." },
+      { "id": 98, "name": "Flavored yogurt", "nova": 4, "risk_score": 68, "alternative": "Plain Greek Yogurt", "healthy_hack": "Mix 50% plain yogurt with 50% flavored to cut the sugar in half." },
+      { "id": 99, "name": "Ice cream bars", "nova": 4, "risk_score": 92, "alternative": "Frozen Yogurt Bar", "healthy_hack": "Choose the one with nuts; the protein/fat in nuts slows the sugar spike." },
+      { "id": 100, "name": "Frozen desserts", "nova": 4, "risk_score": 88, "alternative": "Real Milk Ice Cream", "healthy_hack": "Check the label for 'Vegetable Oil' - if it's there, it's not real ice cream. Avoid it." },
+      { "id": 101, "name": "Grilled cheese sandwich", "nova": 3, "risk_score": 75, "alternative": "Paneer Sandwich", "healthy_hack": "Use only one slice of cheese and use a sandwich press instead of pan-frying with butter." },
+      { "id": 102, "name": "Club sandwich (with mayo)", "nova": 4, "risk_score": 82, "alternative": "Grilled Chicken Sub", "healthy_hack": "Replace mayo with mustard or mashed avocado for a healthy fat source." },
+      { "id": 103, "name": "Chicken cheese sandwich", "nova": 4, "risk_score": 85, "alternative": "Boiled Chicken Sandwich", "healthy_hack": "Ask for 'brown bread' and extra lettuce/capsicum to increase the volume." },
+      { "id": 104, "name": "Paneer sandwich (buttery)", "nova": 3, "risk_score": 72, "alternative": "Grilled Paneer Wrap", "healthy_hack": "Ask them not to apply butter on the outside of the bread before grilling." },
+      { "id": 105, "name": "Cheese quesadilla", "nova": 3, "risk_score": 80, "alternative": "Corn & Bean Salad", "healthy_hack": "Add lots of bell peppers and onions inside to reduce the cheese-to-veggie ratio." },
+      { "id": 106, "name": "Loaded burrito", "nova": 4, "risk_score": 88, "alternative": "Burrito Bowl (no rice)", "healthy_hack": "Skip the 'sour cream' and 'extra cheese'. Double up on the beans and salsa." },
+      { "id": 107, "name": "Taco (fried shell)", "nova": 4, "risk_score": 84, "alternative": "Soft Shell Taco", "healthy_hack": "Always choose soft corn tortillas over the deep-fried crunchy shells." },
+      { "id": 108, "name": "Nacho cheese dip platter", "nova": 4, "risk_score": 95, "alternative": "Hummus & Carrot Sticks", "healthy_hack": "Share this with at least 3 people. Never finish a dip platter alone." },
+      { "id": 109, "name": "Chicken tenders", "nova": 4, "risk_score": 86, "alternative": "Grilled Chicken Strips", "healthy_hack": "Remove the fried breading from 2 out of every 4 tenders you eat." },
+      { "id": 110, "name": "Fish and chips", "nova": 3, "risk_score": 88, "alternative": "Grilled Fish", "healthy_hack": "Squeeze lots of lemon on the fish and skip the tartar sauce entirely." }
+    ]
+  },
+  {
+    "category": "🍜 More Indian Heavy & Oily Foods",
+    "items": [
+      { "id": 111, "name": "Dal makhani", "nova": 3, "risk_score": 80, "alternative": "Dal Tadka", "healthy_hack": "Eat it with plain steamed rice instead of butter naan to avoid double fat load." },
+      { "id": 112, "name": "Paneer tikka masala", "nova": 3, "risk_score": 82, "alternative": "Paneer Tikka (Dry)", "healthy_hack": "Request the chef to add less cream/malai to the gravy." },
+      { "id": 113, "name": "Malai kofta", "nova": 4, "risk_score": 92, "alternative": "Mix Veg Curry", "healthy_hack": "Eat only the kofta (ball) and leave the rich, oily gravy in the bowl." },
+      { "id": 114, "name": "Lachha paratha (butter)", "nova": 3, "risk_score": 85, "alternative": "Tandoori Roti", "healthy_hack": "Ask for 'no butter' Lachha paratha. The layers already contain enough oil." },
+      { "id": 115, "name": "Tandoori chicken (oily)", "nova": 2, "risk_score": 55, "alternative": "Already Good", "healthy_hack": "Dab it with a napkin. Tandoori is generally the best late-night non-veg choice." },
+      { "id": 116, "name": "Chicken tikka (with butter)", "nova": 2, "risk_score": 60, "alternative": "Dry Chicken Tikka", "healthy_hack": "Ask them specifically 'Bina makkhan ke' (without butter) on top." },
+      { "id": 117, "name": "Egg bhurji pav", "nova": 2, "risk_score": 65, "alternative": "Egg Bhurji (No Pav)", "healthy_hack": "Add 3 portions of onions/tomatoes for every 2 eggs to increase fiber." },
+      { "id": 118, "name": "Anda curry", "nova": 2, "risk_score": 62, "alternative": "Boiled Eggs", "healthy_hack": "Don't eat the yellow yolk if you are having more than 2 eggs late at night." },
+      { "id": 119, "name": "Korma (rich gravy)", "nova": 3, "risk_score": 90, "alternative": "Chicken Stew", "healthy_hack": "The oil floats on top; use a spoon to remove that top oil layer before eating." },
+      { "id": 120, "name": "Biryani (oily)", "nova": 3, "risk_score": 85, "alternative": "Veg Pulao", "healthy_hack": "Eat it with double the amount of cucumber raita to help neutralize the spice and oil." }
+    ]
+  },
+  {
+    "category": "🍰 More Sugary & Dessert Items",
+    "items": [
+      { "id": 121, "name": "Chocolate lava cake", "nova": 4, "risk_score": 98, "alternative": "Dark Chocolate Square", "healthy_hack": "This is a sugar bomb. Share it with 3 friends or eat only 2 spoons." },
+      { "id": 122, "name": "KitKat shake", "nova": 4, "risk_score": 95, "alternative": "Cold Coffee (No Sugar)", "healthy_hack": "Ask for 'Half Sugar' and skip the whipped cream on top." },
+      { "id": 123, "name": "Oreo shake", "nova": 4, "risk_score": 96, "alternative": "Banana Milkshake (No Sugar)", "healthy_hack": "Ask them to use only 1 cookie instead of the usual 3 or 4." },
+      { "id": 124, "name": "Caramel custard", "nova": 3, "risk_score": 78, "alternative": "Fruit Custard", "healthy_hack": "Leave the burnt sugar syrup at the bottom of the cup." },
+      { "id": 125, "name": "Gajar ka halwa", "nova": 3, "risk_score": 85, "alternative": "Roasted Carrots", "healthy_hack": "Avoid the versions with extra 'khoya' or 'mava' on top." },
+      { "id": 126, "name": "Moong dal halwa", "nova": 3, "risk_score": 90, "alternative": "Moong Dal Laddoo", "healthy_hack": "The ghee settles at the bottom; try to take the halwa from the top layer." },
+      { "id": 127, "name": "Soan papdi", "nova": 4, "risk_score": 82, "alternative": "Dry Fruits", "healthy_hack": "Crush a small piece over a bowl of curd to add crunch with less total sugar." },
+      { "id": 128, "name": "Barfi (varieties)", "nova": 3, "risk_score": 80, "alternative": "Anjeer Barfi (No Sugar)", "healthy_hack": "Limit to one small piece and drink a glass of water after eating." },
+      { "id": 129, "name": "Ladoo", "nova": 3, "risk_score": 84, "alternative": "Besan Laddoo (Home-made)", "healthy_hack": "Choose Besan over Boondi as it has a slightly lower glycemic index." },
+      { "id": 130, "name": "Ice cream cake", "nova": 4, "risk_score": 96, "alternative": "Ice Cream (Single Scoop)", "healthy_hack": "Remove the bread/sponge layer and just eat a small portion of the ice cream." }
+    ]
+  },
+  {
+    "category": "🍜 More Instant / Processed Foods",
+    "items": [
+      { "id": 131, "name": "Frozen pizza", "nova": 4, "risk_score": 92, "alternative": "Fresh Pizza", "healthy_hack": "Add your own fresh toppings like capsicum and onions to add some nutrients." },
+      { "id": 132, "name": "Ready-to-eat pasta", "nova": 4, "risk_score": 88, "alternative": "Home-cooked Pasta", "healthy_hack": "Add a cup of hot water to the sauce to dilute the high sodium levels." },
+      { "id": 133, "name": "Instant soup packets", "nova": 4, "risk_score": 72, "alternative": "Clear Veg Soup", "healthy_hack": "Don't add the 'crunchy croutons' often provided with these soups." },
+      { "id": 134, "name": "Frozen chicken nuggets", "nova": 4, "risk_score": 85, "alternative": "Grilled Chicken", "healthy_hack": "Air-fry or bake them; never deep-fry frozen processed meats." },
+      { "id": 135, "name": "Frozen fries", "nova": 4, "risk_score": 86, "alternative": "Home-cut Potato Fries", "healthy_hack": "Air-fry them with a tiny spray of olive oil instead of deep frying." },
+      { "id": 136, "name": "Ready meals (microwave)", "nova": 4, "risk_score": 84, "alternative": "Fresh Leftovers", "healthy_hack": "Transfer the food to a glass plate before heating; avoid microwaving in plastic." },
+      { "id": 137, "name": "Processed cheese slices", "nova": 4, "risk_score": 75, "alternative": "Paneer", "healthy_hack": "Limit to one slice per day; these are very high in emulsifiers and salt." },
+      { "id": 138, "name": "Cheese spreads", "nova": 4, "risk_score": 78, "alternative": "Hung Curd", "healthy_hack": "Use it as a thin layer, not a thick scoop. Mustard is a better flavor alternative." },
+      { "id": 139, "name": "Instant upma", "nova": 4, "risk_score": 65, "alternative": "Home-made Upma", "healthy_hack": "Add a handful of roasted peanuts to add healthy fats and protein." },
+      { "id": 140, "name": "Instant poha", "nova": 4, "risk_score": 62, "alternative": "Fresh Poha", "healthy_hack": "Add lots of fresh lemon juice to help neutralize the preservatives." }
+    ]
+  },
+  {
+    "category": "🥤 More High-Calorie Drinks & Add-ons",
+    "items": [
+      { "id": 141, "name": "Frappuccino", "nova": 4, "risk_score": 94, "alternative": "Iced Latte", "healthy_hack": "Ask for 'no whipped cream' and 'no caramel drizzle' on top." },
+      { "id": 142, "name": "Chocolate frappe", "nova": 4, "risk_score": 92, "alternative": "Cold Coffee", "healthy_hack": "Order the smallest size (short/small) and skip the extra chocolate chips." },
+      { "id": 143, "name": "Sweetened iced tea", "nova": 4, "risk_score": 78, "alternative": "Fresh Lime Soda (Salt)", "healthy_hack": "Ask for 'half sugar' or 'sugar on the side' so you can control it." },
+      { "id": 144, "name": "Flavored soda", "nova": 4, "risk_score": 85, "alternative": "Fresh Fruit Juice", "healthy_hack": "Mix it with plain sparkling water to reduce the chemical flavor and sugar." },
+      { "id": 145, "name": "Energy shots", "nova": 4, "risk_score": 90, "alternative": "Green Tea", "healthy_hack": "Never mix energy shots with alcohol; it creates extreme heart stress." },
+      { "id": 146, "name": "Sugar-loaded protein shakes", "nova": 4, "risk_score": 65, "alternative": "Whey Protein + Water", "healthy_hack": "Check the label for 'Maltodextrin' - if it's high, avoid it before sleep." },
+      { "id": 147, "name": "Malt drinks (Bournvita/Horlicks)", "nova": 4, "risk_score": 72, "alternative": "Turmeric Milk", "healthy_hack": "Use only 1 spoon instead of 2 and don't add extra table sugar to the milk." },
+      { "id": 148, "name": "Packaged cold brew (sweetened)", "nova": 4, "risk_score": 75, "alternative": "Black Cold Brew", "healthy_hack": "Dilute with 50% plain milk to reduce the concentration of sugar." },
+      { "id": 149, "name": "Dessert smoothies", "nova": 4, "risk_score": 88, "alternative": "Banana + Curd", "healthy_hack": "Ask them to remove the 'ice cream base' if they use one." },
+      { "id": 150, "name": "Creamy hot chocolate", "nova": 4, "risk_score": 85, "alternative": "Cocoa + Stevia", "healthy_hack": "Use dark cocoa powder and skip the marshmallows on top." }
+    ]
+  },
+  {
+    "category": "🍝 Italian Artisan & Pasta",
+    "items": [
+      { "id": 176, "name": "Lasagna (excessive cheese)", "nova": 3, "risk_score": 88, "alternative": "Veggie Lasagna", "healthy_hack": "Request more zucchini layers and less bechamel sauce." },
+      { "id": 177, "name": "Fettuccine Alfredo", "nova": 4, "risk_score": 94, "alternative": "Pasta Primavera", "healthy_hack": "Heavy cream is the issue; ask for a light olive oil and garlic toss instead." },
+      { "id": 178, "name": "Ravioli (Butter & Sage)", "nova": 3, "risk_score": 75, "alternative": "Spinach Ravioli (Tomato)", "healthy_hack": "Dab the sage butter with bread but don't eat the soaked crust." },
+      { "id": 179, "name": "Bruschetta (heavy oil)", "nova": 2, "risk_score": 45, "alternative": "Already Good", "healthy_hack": "The tomato topping is great; just ensure the bread isn't swimming in oil." },
+      { "id": 180, "name": "Risotto (extra parmesan)", "nova": 3, "risk_score": 72, "alternative": "Quinoa Risotto", "healthy_hack": "Request it 'al dente' to lower the glycemic index compared to overcooked mushy rice." }
+    ]
+  },
+  {
+    "category": "🧆 Lebanese & Middle Eastern",
+    "items": [
+      { "id": 181, "name": "Lamb Gyro", "nova": 3, "risk_score": 82, "alternative": "Chicken Shish Tawook", "healthy_hack": "The lamb strip meat is processed; choose whole grilled chicken pieces." },
+      { "id": 182, "name": "Baba Ganoush (oily)", "nova": 2, "risk_score": 40, "alternative": "Hummus", "healthy_hack": "Sometimes mixed with too much tahini/oil; look for the smokey, purple variants." },
+      { "id": 183, "name": "Baklava", "nova": 3, "risk_score": 95, "alternative": "Dried Fig", "healthy_hack": "Honey and nuts are good, but the filo is pure butter. Limit to one tiny triangle." },
+      { "id": 184, "name": "Tabbouleh (high salt)", "nova": 2, "risk_score": 30, "alternative": "Already Great", "healthy_hack": "The parsley is a superfood; just watch out for the salt in the dressing." },
+      { "id": 185, "name": "Kibbeh (fried)", "nova": 3, "risk_score": 85, "alternative": "Grilled Kibbeh", "healthy_hack": "The outer shell is fried wheat; eat the spiced meat inside and leave half the shell." }
+    ]
+  },
+  {
+    "category": "🍬 Traditional Indian Confections",
+    "items": [
+      { "id": 186, "name": "Kaju Katli", "nova": 3, "risk_score": 78, "alternative": "Roasted Cashews", "healthy_hack": "Made with sugar and cashews; it's dense. Limit to two pieces at most." },
+      { "id": 187, "name": "Mysore Pak (Ghee heavy)", "nova": 3, "risk_score": 92, "alternative": "Besan Laddoo", "healthy_hack": "Ghee is healthy in moderation, but here it's excessive. Squeeze slightly before eating." },
+      { "id": 188, "name": "Petha", "nova": 3, "risk_score": 85, "alternative": "Fresh Ash Gourd", "healthy_hack": "Pure sugar-soaked gourd; wash with warm water to remove surface syrup." },
+      { "id": 189, "name": "Sandesh", "nova": 2, "risk_score": 55, "alternative": "Already Good", "healthy_hack": "One of the better sweets as it's fresh chenna; opt for the 'Nolen Gur' variant." },
+      { "id": 190, "name": "Malpua (deep fried)", "nova": 3, "risk_score": 98, "alternative": "Wheat Pancake", "healthy_hack": "Fried in ghee and soaked in syrup; this is a metabolic disaster. Avoid late at night." }
+    ]
+  },
+  {
+    "category": "🥦 Elite Bio-Hacker Snacks",
+    "items": [
+      { "id": 191, "name": "Kale Chips (packaged)", "nova": 4, "risk_score": 45, "alternative": "Fresh Kale", "healthy_hack": "Check for 'Maltodextrin' and excess salt. Making them at home is 10x better." },
+      { "id": 192, "name": "Chia Pudding (sugary)", "nova": 3, "risk_score": 35, "alternative": "Already Good", "healthy_hack": "Replace honey/maple with mashed berries for natural sweetness." },
+      { "id": 193, "name": "Seaweed Snacks", "nova": 3, "risk_score": 25, "alternative": "Already Great", "healthy_hack": "Excellent for iodine; just ensure they aren't coated in tertiary palm oil." },
+      { "id": 194, "name": "Bone Broth (canned)", "nova": 4, "risk_score": 50, "alternative": "Home-made Broth", "healthy_hack": "Watch the sodium; add fresh ginger and turmeric to boost anti-inflammatory properties." },
+      { "id": 195, "name": "Edamame (salted)", "nova": 2, "risk_score": 20, "alternative": "Already Great", "healthy_hack": "Ask for 'No Salt' and add a dash of lemon and chili flakes instead." }
+    ]
+  },
+  {
+    "category": "🍕 Global Fusion Junk",
+    "items": [
+      { "id": 196, "name": "Deep Dish Pizza", "nova": 4, "risk_score": 96, "alternative": "New York Slice", "healthy_hack": "The crust is very thick and oily; eat only the toppings and half the base." },
+      { "id": 197, "name": "Poutine (Gravy & Curds)", "nova": 4, "risk_score": 94, "alternative": "Baked Potato", "healthy_hack": "The combo of starch + fat + salt is addictive. Share with the whole table." },
+      { "id": 198, "name": "Corn Dogs", "nova": 4, "risk_score": 90, "alternative": "Grilled Sausage", "healthy_hack": "The cornmeal batter is deep-fried; remove it and eat the protein inside." },
+      { "id": 199, "name": "Buffalo Wings (Ranch)", "nova": 4, "risk_score": 88, "alternative": "Celery with Hummus", "healthy_hack": "The Ranch dip is pure fat; switch to a blue cheese dip or none at all." },
+      { "id": 200, "name": "Loaded Baked Potato", "nova": 3, "risk_score": 75, "alternative": "Sweet Potato", "healthy_hack": "Avoid the bacon bits and use Greek yogurt instead of sour cream." }
+    ]
+  },
+  {
+    "category": "🍩 Breakfast Indulgences",
+    "items": [
+      { "id": 201, "name": "Glazed Donut", "nova": 4, "risk_score": 92, "alternative": "Whole Wheat Toast", "healthy_hack": "One donut can spike sugar for hours; eat it after a protein-rich meal." },
+      { "id": 202, "name": "Chocolate Croissant", "nova": 4, "risk_score": 88, "alternative": "Plain Croissant", "healthy_hack": "High in trans fats; heat it up to melt the fat and eat it slowly with coffee." },
+      { "id": 203, "name": "Cinnamon Roll", "nova": 4, "risk_score": 94, "alternative": "Apple Tart", "healthy_hack": "The icing is pure sugar; scrape it off to save at least 150 calories." },
+      { "id": 204, "name": "Maple Pecan Danish", "nova": 4, "risk_score": 85, "alternative": "Oatmeal Cookies", "healthy_hack": "The nuts are healthy, but the glaze is not. Pair with a bitter black tea." },
+      { "id": 205, "name": "Fruit Loops / Cereals", "nova": 4, "risk_score": 90, "alternative": "Muesli", "healthy_hack": "Mostly colored corn and sugar; add a handful of walnuts to slow digestion." }
+    ]
+  },
+  {
+    "category": "🍛 Asian Curries & Rice",
+    "items": [
+      { "id": 206, "name": "Green Curry (high coconut milk)", "nova": 3, "risk_score": 78, "alternative": "Tom Yum Soup", "healthy_hack": "Coconut milk is high in saturated fat; don't drink the curry liquid like soup." },
+      { "id": 207, "name": "Massaman Curry", "nova": 3, "risk_score": 82, "alternative": "Lemongrass Chicken", "healthy_hack": "Peanuts and potatoes add carbs; balance with extra steamed bok choy." },
+      { "id": 208, "name": "Chicken Tikka Masala", "nova": 3, "risk_score": 84, "alternative": "Chicken Tikka", "healthy_hack": "The 'Masala' gravy is mostly oil and cream; focus on the chicken pieces." },
+      { "id": 209, "name": "Lamb Rogan Josh", "nova": 3, "risk_score": 85, "alternative": "Lamb Stew", "healthy_hack": "Rich and heavy; eat with unbuttered roti or just a small portion of rice." },
+      { "id": 210, "name": "Japanese Curry", "nova": 4, "risk_score": 80, "alternative": "Miso Soup", "healthy_hack": "The roux is made with flour and fat; add extra carrots and potatoes but less sauce." }
+    ]
+  },
+  {
+    "category": "🥨 Global Salty Snacks",
+    "items": [
+      { "id": 211, "name": "Pretzels (salted)", "nova": 3, "risk_score": 60, "alternative": "Roasted Almonds", "healthy_hack": "Brush off the excess salt crystals to reduce sodium intake significantly." },
+      { "id": 212, "name": "Popcorn (Caramel)", "nova": 4, "risk_score": 88, "alternative": "Salted Popcorn", "healthy_hack": "Sugar coating turns fiber into candy; mix 50/50 with plain popcorn." },
+      { "id": 213, "name": "Tortilla Chips (Commercial)", "nova": 4, "risk_score": 75, "alternative": "Corn Kernels", "healthy_hack": "Dip in salsa, which is almost zero calorie, rather than cheese or ranch." },
+      { "id": 214, "name": "Beef Jerky", "nova": 4, "risk_score": 72, "alternative": "Boiled Eggs", "healthy_hack": "High in protein but also high in nitrates and sodium; eat in moderation." },
+      { "id": 215, "name": "Rice Cakes (white)", "nova": 3, "risk_score": 45, "alternative": "Brown Rice Cakes", "healthy_hack": "Add peanut butter to provide fat/protein to lower the high glycemic index." }
+    ]
+  },
+  {
+    "category": "🍮 European Desserts",
+    "items": [
+      { "id": 216, "name": "Tiramisu", "nova": 4, "risk_score": 90, "alternative": "Mascarpone & Berries", "healthy_hack": "The ladyfingers are soaked in sugar; focus on the creamy cheese part instead." },
+      { "id": 217, "name": "Panna Cotta", "nova": 3, "risk_score": 75, "alternative": "Greek Yogurt", "healthy_hack": "Essentially sweetened cream; add fresh raspberry sauce for antioxidants." },
+      { "id": 218, "name": "Crème Brûlée", "nova": 4, "risk_score": 95, "alternative": "Fruit Tart", "healthy_hack": "The burnt sugar top is 100% glucose. Break it but don't eat all the shards." },
+      { "id": 219, "name": "Profiteroles", "nova": 4, "risk_score": 88, "alternative": "Single Macaron", "healthy_hack": "Small but calorie dense; skip the chocolate sauce drizzle on top." },
+      { "id": 220, "name": "Apple Strudel", "nova": 3, "risk_score": 72, "alternative": "Fresh Apple", "healthy_hack": "The filling is mostly fruit; avoid the vanilla custard/ice cream side." }
+    ]
+  },
+  {
+    "category": "🍗 American Diner Classics",
+    "items": [
+      { "id": 221, "name": "Chicken Fried Steak", "nova": 4, "risk_score": 98, "alternative": "Grilled Steak", "healthy_hack": "Breaded, fried, and covered in gravy; this is a three-way risk. Share it." },
+      { "id": 222, "name": "Meatloaf (heavy glaze)", "nova": 3, "risk_score": 78, "alternative": "Turkey Burger", "healthy_hack": "The ketchup glaze is high in corn syrup; scrape it off and add fresh peppers." },
+      { "id": 223, "name": "Macaroni Salad", "nova": 4, "risk_score": 82, "alternative": "Potato Salad (Vinaigrette)", "healthy_hack": "Mostly mayo and refined pasta; add chickpeas to at least get some fiber." },
+      { "id": 224, "name": "Clam Chowder", "nova": 3, "risk_score": 70, "alternative": "Tomato Soup", "healthy_hack": "Cream-based; choose 'Manhattan Style' (tomato-based) if ever available." },
+      { "id": 225, "name": "Sloppy Joes", "nova": 3, "risk_score": 85, "alternative": "Chili Con Carne", "healthy_hack": "The sauce is very sugary; eat the meat with a fork and skip the white bun." }
+    ]
+  },
+  {
+    "category": "🥤 Fusion & Trendy Drinks",
+    "items": [
+      { "id": 226, "name": "Dalgona Coffee (sweetened)", "nova": 3, "risk_score": 65, "alternative": "Iced Coffee", "healthy_hack": "Use Stevia for the foam and skip the extra whipped cream." },
+      { "id": 227, "name": "Thai Iced Tea", "nova": 4, "risk_score": 88, "alternative": "Iced Oolong", "healthy_hack": "Condensed milk is the culprit; ask for fresh milk instead to save 20g of sugar." },
+      { "id": 228, "name": "Slushies / Slurpees", "nova": 4, "risk_score": 96, "alternative": "Iced Water with Lemon", "healthy_hack": "Pure chemical syrup and ice; if you must, get the smallest size and drink slowly." },
+      { "id": 229, "name": "Milk Tea with Pearls", "nova": 4, "risk_score": 90, "alternative": "Black Tea with Jelly", "healthy_hack": "Taro or Matcha flavors often use powder mixes; ask for 'Fresh Milk' only." },
+      { "id": 230, "name": "Coconut Water (bottled)", "nova": 1, "risk_score": 15, "alternative": "Already Great", "healthy_hack": "Ensure it says '100% Coconut Water' with no added sugar or flavorings." }
+    ]
+  },
+  {
+    "category": "🌯 Middle Eastern Grills",
+    "items": [
+      { "id": 231, "name": "Mixed Grill Platter", "nova": 2, "risk_score": 60, "alternative": "Already Good", "healthy_hack": "Focus on the grilled meats; avoid the mountain of oily fries usually served underneath." },
+      { "id": 232, "name": "Falafel Plate", "nova": 3, "risk_score": 65, "alternative": "Lentil Soup", "healthy_hack": "Baked falafel is a game changer if the restaurant offers it; otherwise limit to 3." },
+      { "id": 233, "name": "Manakish (Cheese)", "nova": 3, "risk_score": 75, "alternative": "Zatar Manakish", "healthy_hack": "Zatar (thyme) is much healthier and lower in calories than the cheese version." },
+      { "id": 234, "name": "Shawarma Plate (no bread)", "nova": 2, "risk_score": 50, "alternative": "Already Good", "healthy_hack": "Avoid the garlic paste (toum) which is mostly oil and starch emulsified." },
+      { "id": 235, "name": "Lentil Soup (Indian style)", "nova": 1, "risk_score": 10, "alternative": "Already Great", "healthy_hack": "Dal is perfect; just watch the 'Tadka' (tempering) for excess oil/ghee." }
+    ]
+  },
+  {
+    "category": "🥨 More Healthy Alternatives",
+    "items": [
+      { "id": 236, "name": "Rice Crackers", "nova": 3, "risk_score": 40, "alternative": "Cucumber Slices", "healthy_hack": "Pair with a protein (tuna, egg) to stabilize the blood sugar response." },
+      { "id": 237, "name": "Peas & Corn (Canned)", "nova": 3, "risk_score": 30, "alternative": "Fresh Peas", "healthy_hack": "Rinse under water for 30 seconds to remove 40% of the canning sodium." },
+      { "id": 238, "name": "Dried Mango (sweetened)", "nova": 3, "risk_score": 68, "alternative": "Fresh Mango", "healthy_hack": "Many are coated in sugar; look for 'Unsulfured' and 'Unsweetened' labels." },
+      { "id": 239, "name": "Veggie Straws", "nova": 4, "risk_score": 70, "alternative": "Air-popped Corn", "healthy_hack": "These are mostly potato starch and oil, not veggies. Don't let the name fool you." },
+      { "id": 240, "name": "Yogurt covered raisins", "nova": 4, "risk_score": 75, "alternative": "Raisins + Nuts", "healthy_hack": "The 'yogurt' is mostly sugar and hydrogenated oil. Stick to plain raisins." }
+    ]
+  },
+  {
+    "category": "🍳 Brunch & Daytime Staples",
+    "items": [
+      { "id": 241, "name": "English Breakfast", "nova": 3, "risk_score": 92, "alternative": "Omelette with Toast", "healthy_hack": "Bacon, sausages, and fried bread are all high risk. Pick only one of the three." },
+      { "id": 242, "name": "Quiche Lorraine", "nova": 3, "risk_score": 85, "alternative": "Frittata", "healthy_hack": "The crust is pure butter; eat the custard filling and leave most of the crust." },
+      { "id": 243, "name": "Avocado Smash (with Feta)", "nova": 2, "risk_score": 35, "alternative": "Already Good", "healthy_hack": "Feta adds salt; ask for 'no salt extra' since the cheese provides enough." },
+      { "id": 244, "name": "Smoked Salmon Bagel", "nova": 3, "risk_score": 60, "alternative": "Salmon Salad", "healthy_hack": "The bagel is a dense carb; choose an open-faced version to cut bread by 50%." },
+      { "id": 245, "name": "Belgian Waffle (Whipped Cream)", "nova": 4, "risk_score": 95, "alternative": "Buckwheat Waffle", "healthy_hack": "Avoid the chocolate chips inside the batter; they melt and hide the sugar count." }
+    ]
+  },
+  {
+    "category": "🍝 More Global Staples",
+    "items": [
+      { "id": 246, "name": "Carbonara (no cream variant)", "nova": 2, "risk_score": 65, "alternative": "Already Good", "healthy_hack": "Authentic use of egg/cheese is better than cream; just watch the Guanciale fat." },
+      { "id": 247, "name": "Butter Garlic Prawns", "nova": 2, "risk_score": 70, "alternative": "Steamed Prawns", "healthy_hack": "The flavor is in the garlic; ask for 'less butter' to keep the protein lean." },
+      { "id": 248, "name": "Chicken Quesadilla (sour cream)", "nova": 4, "risk_score": 82, "alternative": "Chicken Tacos", "healthy_hack": "Use pico de gallo instead of sour cream for a massive calorie saving." },
+      { "id": 249, "name": "Veggie Stir-fry (excessive oil)", "nova": 3, "risk_score": 55, "alternative": "Steamed Veggies", "healthy_hack": "Ask for 'Water-sauteed' or 'Light Oil' to keep the veggies crunchy and healthy." },
+      { "id": 250, "name": "Hot Chocolate (Commercial)", "nova": 4, "risk_score": 88, "alternative": "Dark Cocoa with Milk", "healthy_hack": "Check for 'Milk Solids' and 'Sugar' as the first ingredients; avoid if so." }
+    ]
+  }
+]

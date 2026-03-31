@@ -1,0 +1,60 @@
+import React, { useEffect, useState } from 'react';
+import axios from 'axios'; // Axios install hona chahiye: npm install axios
+import KPICards from '../components/KPICards';
+import WeeklyAnalytics from '../components/WeeklyAnalytics';
+import CircadianRiskTimeline from '../components/CircadianRiskTimeline';
+
+const Dashboard = () => {
+  const [serverStatus, setServerStatus] = useState('Checking...');
+
+  useEffect(() => {
+    // Backend connection check karne ke liye
+    const checkConnection = async () => {
+      try {
+        const res = await axios.get('http://localhost:5000/');
+        setServerStatus('Connected 🚀');
+        console.log("Backend Response:", res.data);
+      } catch (error) {
+        setServerStatus('Offline ❌');
+        console.error("Backend not reachable", error);
+      }
+    };
+    checkConnection();
+  }, []);
+
+  return (
+    <div className="animate-in fade-in duration-500">
+      <div className="mb-12 flex flex-col md:flex-row md:items-end justify-between items-start gap-6">
+        <div>
+          <div className="flex items-center space-x-2 mb-2">
+             <span className={`w-2 h-2 rounded-full ${serverStatus.includes('Connected') ? 'bg-green-500' : 'bg-red-500'} animate-pulse`}></span>
+             <span className="text-[10px] font-black uppercase tracking-widest text-(--color-text-dim)/60 italic">Core: {serverStatus}</span>
+          </div>
+          <h1 className="text-4xl md:text-5xl font-black text-(--color-text-bright) tracking-tightest mb-3 uppercase italic">
+            AI for Late-Night <span className="bg-clip-text text-transparent bg-linear-to-r from-(--color-brand-primary) via-(--color-brand-secondary) to-(--color-brand-accent) glow-text">Food Risk Detection</span>
+          </h1>
+          <p className="text-(--color-text-dim)/80 text-lg font-medium max-w-2xl italic leading-tight">We don't just track what you eat — we predict when it becomes dangerous.</p>
+        </div>
+        <div className="flex space-x-4">
+          <button className="px-8 py-3 rounded-2xl bg-(--color-text-bright) text-(--color-bg-deep) font-black text-sm hover:scale-105 transition-all shadow-xl shadow-black/10 tracking-widest uppercase">
+            Export Intel
+          </button>
+          <button 
+            onClick={() => window.location.href = '/scanner'}
+            className="px-8 py-3 rounded-2xl bg-linear-to-r from-(--color-brand-primary) to-(--color-brand-accent) text-white font-black text-sm hover:shadow-2xl hover:shadow-(--color-brand-primary)/40 hover:scale-105 transition-all tracking-widest uppercase italic"
+          >
+            New Node Scan
+          </button>
+        </div>
+      </div>
+      
+      {/* Ye components props ke through backend data accept kar sakte hain future mein */}
+      <KPICards />
+      <CircadianRiskTimeline />
+      <WeeklyAnalytics />
+      
+    </div>
+  );
+};
+
+export default Dashboard;
