@@ -1,17 +1,26 @@
 import React, { useEffect, useState } from 'react';
-import axios from 'axios'; // Axios install hona chahiye: npm install axios
+import { useNavigate } from 'react-router-dom';
+import axios from 'axios';
+import CONFIG from '../config';
 import KPICards from '../components/KPICards';
 import WeeklyAnalytics from '../components/WeeklyAnalytics';
 import CircadianRiskTimeline from '../components/CircadianRiskTimeline';
 
+/**
+ * Dashboard Component
+ * The central hub for NocturnIQ Intelligence.
+ */
 const Dashboard = () => {
+  const navigate = useNavigate();
   const [serverStatus, setServerStatus] = useState('Checking...');
 
+  /**
+   * Periodically check backend connectivity to update system status UI.
+   */
   useEffect(() => {
-    // Backend connection check karne ke liye
     const checkConnection = async () => {
       try {
-        const res = await axios.get('http://localhost:5000/');
+        const res = await axios.get(CONFIG.API_BASE_URL);
         setServerStatus('Connected 🚀');
         console.log("Backend Response:", res.data);
       } catch (error) {
@@ -21,6 +30,33 @@ const Dashboard = () => {
     };
     checkConnection();
   }, []);
+
+  /**
+   * Generates a JSON intelligence report and triggers a browser download.
+   */
+  const handleExportIntel = () => {
+    const reportData = {
+      platform: "NocturnIQ Command Center",
+      exportDate: new Date().toISOString(),
+      nodeStatus: serverStatus,
+      intelSummary: {
+        riskLevel: "CRITICAL",
+        topRisk: "Hypertension",
+        swapsCompleted: 12482,
+        syncTime: new Date().toLocaleTimeString()
+      }
+    };
+    
+    const blob = new Blob([JSON.stringify(reportData, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `nocturniq-intel-${Date.now()}.json`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+  };
 
   return (
     <div className="animate-in fade-in duration-500">
@@ -36,19 +72,21 @@ const Dashboard = () => {
           <p className="text-(--color-text-dim)/80 text-lg font-medium max-w-2xl italic leading-tight">We don't just track what you eat — we predict when it becomes dangerous.</p>
         </div>
         <div className="flex space-x-4">
-          <button className="px-8 py-3 rounded-2xl bg-(--color-text-bright) text-(--color-bg-deep) font-black text-sm hover:scale-105 transition-all shadow-xl shadow-black/10 tracking-widest uppercase">
+          <button 
+            onClick={handleExportIntel}
+            className="px-8 py-3 rounded-2xl bg-(--color-text-bright) text-(--color-bg-deep) font-black text-sm hover:scale-105 active:scale-95 transition-all shadow-xl shadow-black/10 tracking-widest uppercase cursor-pointer"
+          >
             Export Intel
           </button>
           <button 
-            onClick={() => window.location.href = '/scanner'}
-            className="px-8 py-3 rounded-2xl bg-linear-to-r from-(--color-brand-primary) to-(--color-brand-accent) text-white font-black text-sm hover:shadow-2xl hover:shadow-(--color-brand-primary)/40 hover:scale-105 transition-all tracking-widest uppercase italic"
+            onClick={() => navigate('/scanner')}
+            className="px-8 py-3 rounded-2xl bg-linear-to-r from-(--color-brand-primary) to-(--color-brand-accent) text-white font-black text-sm hover:shadow-2xl hover:shadow-(--color-brand-primary)/40 hover:scale-105 active:scale-95 transition-all tracking-widest uppercase italic cursor-pointer"
           >
             New Node Scan
           </button>
         </div>
       </div>
       
-      {/* Ye components props ke through backend data accept kar sakte hain future mein */}
       <KPICards />
       <CircadianRiskTimeline />
       <WeeklyAnalytics />

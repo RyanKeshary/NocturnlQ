@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Search, ShieldAlert, ShieldCheck, Flame, Moon, UtensilsCrossed, RefreshCw, Lightbulb, Clock } from 'lucide-react';
+import { useApp } from '../context/AppContext';
 
 const RiskScanner = () => {
+  const { addNotification } = useApp();
   const [foodItem, setFoodItem] = useState('Burger');
   const [orderTime, setOrderTime] = useState('01:30');
   const [orderFrequency, setOrderFrequency] = useState('3');
@@ -36,15 +38,24 @@ const RiskScanner = () => {
         orderFrequency
       });
       
-      setScanResult(response.data);
+      const data = response.data;
+      setScanResult(data);
       setIsScanned(true);
+
+      // Trigger intelligence notification
+      addNotification(
+        data.riskScore > 70 ? 'alert' : 'success', 
+        'Scan Protocol Complete', 
+        `${foodItem} at ${orderTime} analysis: ${data.riskLabel} (${data.riskScore}/100)`
+      );
     } catch (error) {
       console.error("Scanning failed:", error);
-      alert("Backend se connect nahi ho pa raha. Server check karein.");
+      addNotification('alert', 'Subsystem Error', 'Backend uplink failed. Scanner offline.');
     } finally {
       setIsScanning(false);
     }
   };
+
 
   const getScore = () => scanResult?.riskScore || 0;
 

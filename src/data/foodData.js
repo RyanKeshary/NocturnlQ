@@ -9,7 +9,7 @@ export const foodDatabase = [
     sodium: 1200,
     novaCategory: 'Ultra-Processed (Group 4)',
     riskLabel: 'High Risk',
-    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=400',
+    image: 'classic_burger_3d_glow_1774948197663.png',
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ export const foodDatabase = [
     sodium: 600,
     novaCategory: 'Ultra-Processed (Group 4)',
     riskLabel: 'High Risk',
-    image: 'https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&q=80&w=400',
+    image: 'https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&q=80&w=400',
   },
   {
     id: 3,
@@ -31,8 +31,9 @@ export const foodDatabase = [
     sodium: 40,
     novaCategory: 'Ultra-Processed (Group 4)',
     riskLabel: 'High Risk',
-    image: 'https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&q=80&w=400',
+    image: 'https://images.unsplash.com/photo-1543253687-30e74037bc8e?auto=format&fit=crop&q=80&w=400',
   },
+
   {
     id: 4,
     name: 'Grilled Chicken Sandwich',
@@ -97,8 +98,9 @@ export const foodDatabase = [
     sodium: 1500,
     novaCategory: 'Ultra-Processed (Group 4)',
     riskLabel: 'High Risk',
-    image: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&q=80&w=400',
+    image: 'fried_chicken_3d_data_1774948289841.png',
   },
+
   {
     id: 10,
     name: 'Tandoori Chicken (Grilled)',
@@ -141,7 +143,7 @@ export const foodDatabase = [
     sodium: 1800,
     novaCategory: 'Ultra-Processed (Group 4)',
     riskLabel: 'Severe Risk',
-    image: 'https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&q=80&w=400',
+    image: 'nachos_3d_risk_1774948314168.png',
   },
   {
     id: 14,

@@ -11,29 +11,33 @@ import ReportsPage from './pages/ReportsPage';
 import SettingsPage from './pages/SettingsPage';
 
 import { ThemeProvider } from './context/ThemeContext';
+import { AppProvider } from './context/AppContext';
 
 function App() {
   return (
-    <ThemeProvider>
-      <BrowserRouter>
-      <Routes>
-        {/* Public Landing Page */}
-        <Route path="/" element={<LandingPage />} />
-        
-        {/* App Routes with Sidebar/Navbar */}
-        <Route element={<AppLayout />}>
-          <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/scanner" element={<RiskScannerPage />} />
-          <Route path="/food-analysis" element={<FoodAnalysisPage />} />
-          <Route path="/recommendations" element={<RecommendationsPage />} />
-          <Route path="/public-health" element={<PublicDashboardPage />} />
-          <Route path="/reports" element={<ReportsPage />} />
-          <Route path="/settings" element={<SettingsPage />} />
-        </Route>
-      </Routes>
-      </BrowserRouter>
-    </ThemeProvider>
+    <AppProvider>
+      <ThemeProvider>
+        <BrowserRouter>
+        <Routes>
+          {/* Public Landing Page */}
+          <Route path="/" element={<LandingPage />} />
+          
+          {/* App Routes with Sidebar/Navbar */}
+          <Route element={<AppLayout />}>
+            <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/scanner" element={<RiskScannerPage />} />
+            <Route path="/food-analysis" element={<FoodAnalysisPage />} />
+            <Route path="/recommendations" element={<RecommendationsPage />} />
+            <Route path="/public-health" element={<PublicDashboardPage />} />
+            <Route path="/reports" element={<ReportsPage />} />
+            <Route path="/settings" element={<SettingsPage />} />
+          </Route>
+        </Routes>
+        </BrowserRouter>
+      </ThemeProvider>
+    </AppProvider>
   );
 }
+
 
 export default App;

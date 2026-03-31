@@ -4,19 +4,27 @@ import { foodDatabase } from '../data/foodData';
 import { defaultRecommendations } from '../data/recommendationsData';
 import { ArrowRight, Search, Zap, ExternalLink, ShoppingBag } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { useApp } from '../context/AppContext';
 
 /**
  * Recommendation Panel Component
  * Displays healthier food alternatives with direct links to food platforms.
  */
 const RecommendationPanel = () => {
+  const { addPoints } = useApp();
+
   const handleOrder = (platform, foodName) => {
     const query = encodeURIComponent(foodName);
     const url = platform === 'swiggy' 
       ? `https://www.swiggy.com/search?query=${query}`
       : `https://www.zomato.com/search?q=${query}`;
+    
+    // Reward user for selecting healthy deflection
+    addPoints(25, `Healthy deflection: ${foodName}`);
+    
     window.open(url, '_blank');
   };
+
 
   return (
     <div className="space-y-6">
